@@ -1,0 +1,1003 @@
+/* Base Reset and Typography */
+/* Light Theme Support */
+.theme-toggle {
+  background: none;
+  border: none;
+  font-size: 1.5rem;
+  cursor: pointer;
+  color: #a97ff5;
+  margin-left: 20px;
+}
+
+body.light-theme {
+  background-color: #ffffff;
+  color: #111;
+}
+
+body.light-theme .top-bar {
+  background-color: #ffffff;
+}
+
+body.light-theme .top-bar h1 {
+  color: #111;
+}
+
+body.light-theme .nav-links a {
+  color: #555;
+}
+
+body.light-theme .nav-links a:hover {
+  background-color: #e2e2e2;
+  color: #000;
+}
+
+body.light-theme .linkedin-btn {
+  border: 1px solid #6f3fd8;
+  color: #6f3fd8;
+}
+
+body.light-theme .linkedin-btn:hover {
+  background-color: #6f3fd8;
+  color: white;
+}
+
+body.light-theme .about-section {
+  background-color: #fff;
+}
+
+body.light-theme .about-text h2 {
+  color: #6f3fd8;
+}
+.light-theme .resume-btn {
+  background-color: #864ee0; /* light purple */
+  color: #fff;
+}
+
+.light-theme .resume-btn:hover {
+  background-color: #a97ff5;
+  color: #000;
+}
+body.light-theme .about-image img {
+  border-color: #6f3fd8;
+  box-shadow: 0 4px 20px rgba(111, 63, 216, 0.2);
+}
+
+body.light-theme .typed-text {
+  color: #6f3fd8;
+}
+
+body.light-theme .skills .skill {
+  background-color: #fff;
+  color: #000;
+  box-shadow: 0 0 8px #ccc;
+}
+
+body.light-theme .icon-wrapper span {
+  color: #222;
+}
+
+body.light-theme .projects .project-card {
+  background: #fff;
+  box-shadow: 0 0 8px #ccc;
+}
+
+body.light-theme .project-icon {
+  color: #6f3fd8;
+}
+
+body.light-theme .timeline-content {
+  background: #fff;
+  color: #111;
+}
+
+body.light-theme .timeline-content p,
+body.light-theme .timeline-content .date {
+  color: #333;
+}
+
+body.light-theme .education-section,
+body.light-theme .experience-section {
+  background-color: #fff;
+}
+
+body.light-theme .education-card {
+  background: #fff;
+  box-shadow: 0 0 8px #ccc;
+  color: #000;
+}
+
+body.light-theme .education-card .icon {
+  color: #6f3fd8;
+}
+body.light-theme .footer {
+  background-color: #eaeaea;
+  color: #333;
+}
+
+body.light-theme .footer-links a {
+  color: #6f3fd8;
+}
+body.light-theme .footer-links a:hover {
+  color: #000;
+}
+body.light-theme .social-icons i {
+  color: #000;
+}
+.content-section h2,
+.career-education-section h2,
+.experience-section h2,
+.education-section h2 {
+  color: #a97ff5;
+}
+
+body.light-theme .content-section h3,
+body.light-theme .experience-section h3,
+body.light-theme .education-section h3 {
+  /* color: #6f3fd8; or any suitable color */
+  color: #000;
+}
+body.light-theme .content-section p,
+body.light-theme .experience-section p,
+body.light-theme .education-section p {
+  color: #333;
+}
+/* Dark Theme */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Poppins', sans-serif;
+  background-color: #000;
+  color: #f0f0f0;
+  line-height: 1.6;
+}
+
+h1, h2, h3 {
+  font-weight: bold;
+}
+
+a {
+  color: #a97ff5;
+  text-decoration: none;
+}
+
+img {
+  max-width: 100%;
+  display: block;
+}
+
+/* Header & Nav */
+.top-bar {
+  background-color: #111;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 20px 30px;
+  flex-wrap: wrap;
+  color: #ccc;
+  
+}
+
+.top-bar h1{
+  font-family: 'Montserrat', sans-serif;
+  font-weight: 700;
+  font-size: 2.2rem;
+ 
+  color: #ccc;
+  
+
+}
+
+
+.nav-links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 20px;
+  align-items: center;
+   color: #ccc;
+   
+ 
+}
+
+.nav-links a {
+  color: #ccc;
+  font-size: 1rem;
+  padding: 6px 10px;
+  border-radius: 5px;
+  transition: color 0.3s ease;
+   color: #ccc;
+   
+  
+}
+
+.nav-links a:hover {
+  background-color: #2a2a2a;
+  color: #fff;
+  
+  
+   color: #ccc;
+}
+
+.linkedin-btn {
+  border: 1px solid #a97ff5;
+  color: #a97ff5;
+  padding: 6px 12px;
+  border-radius: 6px;
+  transition: 0.3s;
+}
+
+.linkedin-btn:hover {
+  background-color: #a97ff5;
+  color: #000;
+}
+
+.highlight {
+  color: #a97ff5;
+}
+
+/* About Section */
+.about-section {
+  padding: 20px;
+  display: flex;
+  justify-content: space-between;
+  background-color: #000;
+}
+
+.about-content {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  max-width: 100%;
+  margin: auto;
+}
+
+.about-text {
+  flex: 1;
+  min-width: 280px;
+  margin-left: 50px;
+  /* text-align: justify; */
+}
+
+.about-text h2 {
+  font-size: 50px;
+  color: #a97ff5;
+  margin-bottom: 20px;
+}
+
+.about-text p {
+  text-align: justify;
+}
+.about-image {
+  flex: 1;
+  text-align: center;
+  min-width: 100px;
+  padding: 20px;
+}
+
+.about-image img {
+  width: 100%;
+  max-width: 250px;
+  height: 350px;
+  border: 4px solid #a97ff5;
+  border-radius: 12px;
+  box-shadow: 0 4px 20px rgba(169, 127, 245, 0.4);
+  transition: transform 0.3s ease;
+  margin: auto;
+}
+
+.about-image img:hover {
+  transform: scale(1.05);
+}
+
+.typed-text {
+  color: #a855f7;
+  font-weight: bold;
+}
+
+.typed-text::after {
+  content: '|';
+  animation: blink 0.7s infinite;
+  color: #a97ff5;
+}
+
+@keyframes blink {
+  0%, 100% { opacity: 1; }
+  50% { opacity: 0; }
+}
+.resume-btn {
+    display: inline-block;
+    margin-top: 20px;
+    background-color: #000;
+    color: #fff;
+    padding: 10px 20px;
+    border-radius: 8px;
+    font-weight: bold;
+    transition: background 0.3s;
+    text-decoration: none;
+}
+
+.resume-btn:hover {
+  background-color: #864ee0;
+  color: white;
+}
+/*arrange sections vertically*/
+/* Arrange sections vertically one below the other */
+.main-section {
+  display: flex;
+ 
+  align-items: center;
+  gap: 30px;
+  padding: 40px;
+  background-color:black;
+  color: white;
+  min-height: 100vh;
+
+}
+
+/* Styling for each section box */
+section {
+  border:none;
+  border:none;
+  padding: 10px;
+  width:100%;
+  background-color:black;
+  box-shadow:none;
+}
+
+
+/* Sections Heading */
+.content-section h2,
+.experience-section h2,
+.education-section h2 {
+  text-align: center;
+  font-size: 2.5rem;
+  margin-bottom: 40px;
+  color: #a97ff5;
+}
+
+/* Skills */
+.skills {
+  display: flex;
+  justify-content: space-around;
+  flex-wrap: wrap;
+  margin-top: 30px;
+    justify-content: center; 
+      gap: 40px;     
+}
+
+.skill {
+  background-color: #222;
+  border-radius: 10px;
+  padding: 20px;
+  width: 250px;
+  margin: 10px;
+  text-align: center;
+  box-shadow: 0 0 8px #333;
+  transition: transform 0.3s;
+ justify-content: space-around;
+  justify-content: center;
+  align-items: center;
+   height: auto;            /* Let each box height fit content */
+  align-items: flex-start;
+   height: 300px;   /* Or adjust as needed */
+ 
+}
+
+.skill:hover {
+  transform: scale(1.05);
+}
+
+.skill h3 i {
+  margin-right: 8px;
+  color: #a97ff5;
+}
+
+.icon-grid {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 20px;
+  justify-content: center;
+  margin-top: 15px;
+}
+
+.icon-wrapper {
+  width: 90px;
+  text-align: center;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 8px;
+  transition: transform 0.3s ease;
+}
+
+.icon-wrapper:hover {
+  transform: scale(1.15);
+}
+
+.tech-icon {
+  height: 60px;
+  width: 60px;
+  object-fit: contain;
+  background-color: white;
+  padding: 8px;
+  border-radius: 12px;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.3);
+}
+
+.icon-wrapper span {
+  font-size: 0.95rem;
+  color: #f0f0f0;
+}
+
+
+/* Career & Education Combined */
+.career-education-section {
+  background-color: #000;
+  padding: 60px 20px;
+  text-align: center;
+}
+
+.education-cards {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 30px;
+}
+
+.education-card {
+  background: #2b2b2b;
+  border-radius: 10px;
+  padding: 30px 20px;
+  width: 280px;
+  box-shadow: 0 0 10px rgba(169, 127, 245, 0.2);
+  transition: transform 0.3s;
+}
+
+.education-card:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 0 20px rgba(169, 127, 245, 0.5);
+}
+
+.education-card .icon {
+  font-size: 2.5rem;
+  color: #a97ff5;
+  margin-bottom: 15px;
+}
+
+.education-card h3 {
+  color: #fff;
+  margin-bottom: 10px;
+}
+
+.education-card p {
+  color: #ccc;
+  font-size: 1rem;
+}
+
+.education-card .date {
+  color: #a97ff5;
+  font-style: italic;
+}
+.career-education-section{
+   margin-top: 30px;
+}
+#career-education h2 {
+  margin-bottom: 90px;  /* Or adjust value */
+}
+/* Footer */
+.footer {
+  background-color: #111;
+  text-align: center;
+  color: #ccc;
+  padding: 30px 20px;
+}
+
+.footer-links a {
+  margin: 0 15px;
+  color: #a97ff5;
+  text-decoration: none;
+}
+
+.footer-links a:hover {
+  color: #fff;
+}
+
+.social-container {
+  text-align: center;
+}
+
+.social-icons {
+  list-style: none;
+  padding: 0;
+  margin: 1em;
+}
+
+.social-icons li {
+  display: inline-block;
+  font-size: 1.2em;
+  margin: 0.15em;
+  position: relative;
+}
+
+.social-icons i {
+  color: white;
+  position: absolute;
+  top: 21px;
+  left: 21px;
+  transition: all 265ms ease-out;
+}
+
+.social-icons a {
+  display: inline-block;
+}
+
+.social-icons a:before {
+  content: " ";
+  width: 60px;
+  height: 60px;
+  border-radius: 100%;
+  display: block;
+  background: linear-gradient(45deg, #9241fd, #450076);
+  transition: all 265ms ease-out;
+}
+
+.social-icons a:hover:before {
+  transform: scale(0);
+}
+
+.social-icons a:hover i {
+  transform: scale(2.2);
+  color: #b754f9;
+  background: -webkit-linear-gradient(45deg, #9241fd, #450076);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+/* Go to Top Button */
+#goTopBtn {
+  position: fixed;
+  bottom: 30px;
+  right: 30px;
+  z-index: 99;
+  font-size: 18px;
+  background-color: #450076;
+  color: white;
+  border: none;
+  padding: 15px 18px;
+  border-radius: 50%;
+  cursor: pointer;
+  display: none;
+  transition: background-color 0.3s;
+}
+
+#goTopBtn:hover {
+  background-color: #864ee0;
+}
+
+/* Responsive Nav Toggle */
+.nav-toggle {
+  display: none;
+  background: none;
+  border: none;
+  font-size: 1.5rem;
+  color: #a97ff5;
+  cursor: pointer;
+}
+
+@media (max-width: 768px) {
+  .nav-toggle {
+    display: block;
+    margin-left: auto;
+  }
+
+  .nav-links {
+    flex-direction: column;
+    width: 100%;
+    display: none;
+  }
+
+  .nav-links.active {
+    display: flex;
+  }
+
+  .about-content {
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+  }
+
+  .about-text {
+    padding: 0;
+    margin-left: 10px;
+  }
+
+  .about-image img {
+    max-width: 80%;
+    height: auto;
+    margin: 20px auto;
+  }
+}
+.achievement-list {
+  list-style-type: none;
+  padding-left: 0;
+}
+
+.achievement-list li {
+  margin-bottom: 10px;
+  font-size: 18px;
+}
+
+.achievement-img {
+  display: block;
+  width: 200px;
+  margin-top: 10px;
+  border-radius: 10px;
+  box-shadow: 0 0 8px rgba(0, 0, 0, 0.3);
+  transition: transform 0.3s;
+}
+
+.achievement-img:hover {
+  transform: scale(1.05);
+}
+.certificate-icon {
+  width: 40px;
+  height: auto;
+  margin-left: 10px;
+  vertical-align: middle;
+  border-radius: 5px;
+  cursor: pointer;
+  transition: transform 0.3s;
+}
+
+.certificate-icon:hover {
+  transform: scale(1.2);
+}
+
+/* Reduce gap between sections */
+.about-section {
+  margin-bottom: 0px; /* Add this */
+}
+
+.content-section {
+  padding-top: 20px;
+  margin-top: 0;
+}
+.achievement-list li {
+  margin-bottom: 10px;
+  font-size: 18px;
+  display: flex;
+  align-items: center;
+}
+.certificate-icon {
+  margin-left: 8px;
+}
+/* Fix white background in light mode for main sections */
+body.light-theme .content-section,
+body.light-theme .career-education-section,
+body.light-theme .education-section,
+body.light-theme .experience-section {
+  background-color: #f9f9f9; /* or #ffffff if you want pure white */
+  color: #000;
+}
+body.light-theme .skill,
+body.light-theme .education-card {
+  background-color: #ffffff;
+  color: #000;
+  box-shadow: 0 0 10px rgba(0,0,0,0.1);
+}
+
+body.light-theme .skill h3 i,
+body.light-theme .education-card .icon {
+  color: #6f3fd8;
+}
+.career-education-section {
+  background-color: #000;
+}
+.career-education-section {
+  background-color: inherit;
+}
+.content-section {
+  background-color: inherit;
+}
+body.light-theme .career-education-section {
+  background-color: #fff;
+}
+
+body.light-theme .education-card {
+  background: #fff;
+  color: #000;
+  box-shadow: 0 0 10px rgba(111, 63, 216, 0.2);
+}
+
+body.light-theme .education-card h3 {
+  color: #111;
+}
+
+body.light-theme .education-card p {
+  color: #333;
+}
+
+body.light-theme .education-card .icon {
+  color: #6f3fd8;
+}
+/* Light mode specific for Achievements section */
+body.light-theme #achievements-certificates {
+  background-color: #fff;
+}
+
+body.light-theme #achievements-certificates .education-card {
+  background: #fff;
+  color: #000;
+  box-shadow: 0 0 10px rgba(111, 63, 216, 0.2);
+}
+
+body.light-theme #achievements-certificates .education-card h3 {
+  color: #111;
+}
+
+body.light-theme #achievements-certificates .education-card p {
+  color: #333;
+}
+
+body.light-theme #achievements-certificates .education-card .icon {
+  color: #6f3fd8;
+}
+/* Only Achievements & Certificates Section */
+#achievements-certificates {
+  font-family: 'Roboto Slab', serif; /* or any font you like */
+}
+
+/* Optional: Only list items or h2 inside achievements section */
+#achievements-certificates h2 {
+  font-family: 'Montserrat', sans-serif;
+  font-weight: 700;
+  font-size: 2.2rem;
+}
+
+#achievements-certificates li {
+  font-family: 'Poppins', sans-serif;
+  font-size: 18px;
+   font-family: 'Montserrat', sans-serif;
+  font-weight: 700;
+  font-size: 1.1rem;
+  color:black;
+}
+
+body.light-theme #achievements-certificates {
+  background-color: #ffffff;
+}
+
+body.light-theme #achievements-certificates .education-card {
+  background-color: #ffffff;
+  color: #000;
+  box-shadow: 0 0 8px #ccc;
+}
+
+body.light-theme #achievements-certificates .education-card h3 {
+  color: #000;
+}
+
+body.light-theme #achievements-certificates .education-card p {
+  color: #333;
+}
+
+body.light-theme #achievements-certificates .icon {
+  color: #a97ff5;
+}
+
+body.light-theme #achievements-certificates li {
+  color: #000;
+}
+#achievements-certificates .education-card ul li {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 15px;
+  padding: 10px 0;
+}
+
+#achievements-certificates .education-card ul li h3 {
+  font-size: 1rem;
+  font-family: 'Montserrat', sans-serif;
+  color: #fff;
+  font-weight: bold;
+  margin: 0;
+}
+
+body.light-theme #achievements-certificates .education-card ul li h3 {
+  color: #000;
+}
+
+#achievements-certificates .certificate-icon {
+  width: 40px;
+  height: auto;
+  margin-left: auto;
+  border-radius: 8px;
+  transition: transform 0.3s ease;
+}
+
+#achievements-certificates .certificate-icon:hover {
+  transform: scale(1.2);
+}
+
+.cert-link {
+  margin-top: 10px;
+  font-weight: bold;
+  font-family: 'Poppins', sans-serif;
+}
+
+.cert-link a {
+  text-decoration: none;
+  color: #a97ff5;
+}
+
+.cert-link a:hover {
+  text-decoration: underline;
+}
+/* Light Theme: Soft background for Skills */
+body.light-theme .skill {
+  background-color: #f9f9ff;
+  box-shadow: 0 0 8px #ddd;
+}
+
+/* Dark Theme remains untouched */
+.skill {
+  background-color: #222;
+  box-shadow: 0 0 8px #333;
+}
+/* Light Theme Header: Match footer color */
+body.light-theme .top-bar {
+  background-color: #eaeaea;
+  color: #222;
+  box-shadow: 0 2px 4px rgba(0,0,0,0.1); /* optional soft shadow */
+}
+
+/* Light Theme Header Title */
+body.light-theme .top-bar h1 {
+  color: #222;
+}
+
+/* Light Theme Nav Links */
+body.light-theme .nav-links a {
+  color: #222;
+  font-weight: 500;
+}
+
+body.light-theme .nav-links a:hover {
+  background-color: #dcdcdc;
+  color: #000;
+}
+
+/* Highlight color in name */
+body.light-theme .highlight {
+  color: #6f3fd8;  /* violet stays the same */
+}
+/* Add this to your CSS */
+html, body {
+  margin: 0;
+  padding: 0;
+}
+/* Remove extra space between sections */
+section {
+  margin: 0;
+  padding-top: 30px;
+  padding-bottom: 30px;
+}
+
+/* Optional: tighter section layout */
+.about-section,
+.content-section,
+.career-education-section,
+#achievements-certificates {
+  margin: 0;
+  padding-top: 20px;
+  padding-bottom: 20px;
+}
+h2 {
+  margin-top: 0;
+  margin-bottom: 20px;
+}
+.skill {
+  margin-bottom: 20px;
+}
+.education-card {
+  margin-bottom: 20px;
+}
+.footer {
+  padding: 15px 20px;
+}
+section {
+  background-color: rgba(0, 255, 0, 0.05); /* light green for testing */
+}
+/* === THEME-BASED SECTION COLORS === */
+
+/* ----- ABOUT SECTION ----- */
+.about-section {
+  padding: 40px 20px;
+}
+
+body.light-theme .about-section {
+  background-color: #ffffff;
+  color: #000;
+}
+
+body:not(.light-theme) .about-section {
+  background-color:  #1a1a1a;
+  
+  color: #f0f0f0;
+}
+
+/* ----- SKILLS SECTION ----- */
+#skills {
+  padding: 40px 20px;
+}
+
+body.light-theme #skills {
+  background-color: #f5f5f5;
+}
+
+body:not(.light-theme) #skills {
+  background-color: #222;
+}
+
+/* ----- EDUCATION & CAREER PATH ----- */
+#career-education {
+  padding: 40px 20px;
+}
+
+body.light-theme #career-education {
+  background-color:  #f9f9f9;
+}
+
+body:not(.light-theme) #career-education {
+  background-color: #1a1a1a;
+}
+
+/* ----- ACHIEVEMENTS & CERTIFICATES ----- */
+#achievements-certificates {
+  padding: 40px 20px;
+}
+
+body.light-theme #achievements-certificates {
+  background-color:  #f5f5f5;
+}
+
+body:not(.light-theme) #achievements-certificates {
+  background-color: #222222;
+}
+section h2 {
+  text-align: center;
+  font-size: 2.2rem;
+  font-family: 'Montserrat', sans-serif;
+  margin-bottom: 30px;
+}
+
+body.light-theme section h2 {
+  color: #6f3fd8;
+}
+
+body:not(.light-theme) section h2 {
+  color: #a97ff5;
+}
+/* DARK THEME: Make header match footer */
+body:not(.light-theme) .top-bar {
+  background-color: #000;  /* Same as footer */
+  color: #ccc;
+  box-shadow: none;
+}
+
+
+
+
+
+
+
+
+
+
+
+
